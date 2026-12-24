@@ -1,0 +1,6 @@
+{
+  "name": "Smart POS",
+  "description": "A comprehensive Android Point of Sale (POS) application for managing sales, inventory, low stock alerts, customers, employee sessions, and business analytics offline and online.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
