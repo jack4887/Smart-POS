@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="68" viewBox="0 0 320 68" role="img" aria-label="Buy me a coffee - $25 with PayPal">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#003087"/>
+      <stop offset="55%" stop-color="#005EA6"/>
+      <stop offset="100%" stop-color="#0070BA"/>
+    </linearGradient>
+    <linearGradient id="cup" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#F1F5F9"/>
+    </linearGradient>
+    <linearGradient id="pill" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFC439"/>
+      <stop offset="100%" stop-color="#FFB703"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Main button card -->
+  <rect x="2" y="2" width="316" height="64" rx="16" fill="url(#bg)" stroke="#002366" stroke-opacity="0.25" stroke-width="1.5"/>
+
+  <!-- Subtle top sheen -->
+  <path d="M18 3 H302 Q317 3 317 18 V24 H3 V18 Q3 3 18 3 Z" fill="#FFFFFF" fill-opacity="0.06"/>
+
+  <!-- Coffee cup badge circle -->
+  <circle cx="38" cy="34" r="22" fill="#FFFFFF" fill-opacity="0.14"/>
+
+  <!-- Rising steam -->
+  <path d="M32 23 C30.5 20.5 33.5 19 32 16.5" fill="none" stroke="#FFE08A" stroke-width="2" stroke-linecap="round"/>
+  <path d="M38 22 C36.5 19.2 39.5 17.5 38 14.8" fill="none" stroke="#FFE08A" stroke-width="2" stroke-linecap="round"/>
+  <path d="M44 23 C42.5 20.5 45.5 19 44 16.5" fill="none" stroke="#FFE08A" stroke-width="2" stroke-linecap="round"/>
+
+  <!-- Coffee cup body -->
+  <path d="M27 27 H48 V37 C48 42.5 43.8 46.5 37.5 46.5 C31.2 46.5 27 42.5 27 37 Z" fill="url(#cup)"/>
+  <!-- Cup handle -->
+  <path d="M48 30 H50.5 C53.2 30 55 31.8 55 34.5 C55 37.2 53.2 39 50.5 39 H48" fill="none" stroke="#FFFFFF" stroke-width="2.6" stroke-linecap="round"/>
+  <!-- Coffee sleeve accent -->
+  <rect x="27" y="33" width="21" height="6" rx="1.2" fill="#D97706"/>
+  <!-- Saucer -->
+  <rect x="25" y="48" width="25" height="2.8" rx="1.4" fill="#FFFFFF" fill-opacity="0.9"/>
+
+  <!-- Text block -->
+  <text x="72" y="30" fill="#FFFFFF" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="16" font-weight="700" letter-spacing="0.1">Buy me a coffee</text>
+
+  <!-- PayPal monogram + label -->
+  <g transform="translate(72, 38)">
+    <!-- Overlapping PayPal P shapes -->
+    <path d="M3.6 1.2 H8.2 C10.4 1.2 11.4 2.3 11.1 4.2 C10.8 6.4 9.2 7.5 7.1 7.5 H5.4 L4.7 11.8 H2.2 Z" fill="#FFFFFF"/>
+    <path d="M6.4 4.2 H10.6 C12.5 4.2 13.4 5.2 13.1 6.9 C12.8 8.9 11.4 9.9 9.5 9.9 H8.0 L7.4 13.6 H5.1 Z" fill="#7DD3FC" fill-opacity="0.95"/>
+    <text x="19" y="10.8" fill="#E0F2FE" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="12.5" font-weight="600">PayPal</text>
+  </g>
+
+  <!-- $25 amount pill -->
+  <rect x="234" y="19" width="70" height="30" rx="15" fill="url(#pill)"/>
+  <text x="269" y="39.5" text-anchor="middle" fill="#002366" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="16" font-weight="800">$25</text>
+</svg>

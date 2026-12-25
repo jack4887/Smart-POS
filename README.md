@@ -154,9 +154,12 @@ This project is open source. Feel free to fork it, adapt it for your shop, or ad
 
 ## Support
 
-If Smart POS saved you some time or helped with your shop, feel free to buy me a coffee. Every little bit helps keep the project going.
+If Smart POS saved you some time or helped with your shop, feel free to buy me a coffee. Every cup helps keep the project going.
 
-<a href="https://paypal.me/mayodxv">
-  <img src="https://img.shields.io/badge/Buy%20Me%20a%20Coffee-PayPal-0070BA?style=for-the-badge&logo=paypal&logoColor=white" alt="Buy Me a Coffee via PayPal" />
-</a>
+<p align="left">
+  <a href="https://paypal.me/mayodxv/25">
+    <img src="docs/buy-me-a-coffee.svg" width="320" alt="Buy me a coffee - $25 via PayPal" />
+  </a>
+</p>
+
 
